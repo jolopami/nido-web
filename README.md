@@ -1,6 +1,6 @@
 # Mimbra web
 
-Sitio público de presentación y venta de [Mimbra](https://jolopami.github.io/mimbra-web/), una aplicación local de finanzas personales para Windows.
+Sitio público de presentación y venta de [Mimbra](https://mimbra.es/), una aplicación local de finanzas personales para Windows.
 
 Este repositorio contiene únicamente la web comercial estática y sus recursos gráficos. El código fuente de la aplicación, sus instaladores y los datos de prueba se mantienen en repositorios privados.
 
@@ -15,6 +15,14 @@ La web refleja la versión comercial publicada `1.0.0` y enlaza el checkout real
 La primera versión se distribuye directamente desde Lemon Squeezy sin una firma digital comercial. La landing lo explica antes de la compra y enlaza una guía de instalación específica con la huella SHA-256 del instalador comercial.
 
 La portada, las páginas de instalación y privacidad y todas las guías incluyen metadatos sociales, URL canónica y datos estructurados de Schema.org. `robots.txt` enlaza el sitemap público enviado a Google Search Console y Bing Webmaster Tools.
+
+## Medición
+
+La web está preparada para utilizar Umami Cloud sin cookies ni identificación personal. Registra páginas visitadas, procedencia y los eventos `checkout-click`, `demo-play`, `demo-complete` y `how-it-works-click`.
+
+Para activar la medición, crea el sitio con el dominio `mimbra.es` en Umami y sustituye `UMAMI_WEBSITE_ID` por el identificador asignado en las etiquetas `mimbra-analytics-id` de los archivos HTML. El cargador común está en `analytics.js` y respeta la preferencia «No rastrear» del navegador.
+
+El canal público de atención es `soporte@mimbra.es` y su página de contacto es `soporte.html`.
 
 ## Derechos
 

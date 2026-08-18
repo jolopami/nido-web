@@ -1,45 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jolopami.github.io/mimbra-web/</loc>
+    <loc>https://mimbra.es/</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://jolopami.github.io/mimbra-web/instalacion.html</loc>
+    <loc>https://mimbra.es/instalacion.html</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jolopami.github.io/mimbra-web/privacidad.html</loc>
+    <loc>https://mimbra.es/privacidad.html</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://jolopami.github.io/mimbra-web/guias/</loc>
+    <loc>https://mimbra.es/guias/</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jolopami.github.io/mimbra-web/guias/importar-extracto-bancario.html</loc>
+    <loc>https://mimbra.es/guias/importar-extracto-bancario.html</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jolopami.github.io/mimbra-web/guias/organizar-gastos-sin-conectar-banco.html</loc>
+    <loc>https://mimbra.es/guias/organizar-gastos-sin-conectar-banco.html</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jolopami.github.io/mimbra-web/guias/categorizar-movimientos-bancarios.html</loc>
+    <loc>https://mimbra.es/guias/categorizar-movimientos-bancarios.html</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mimbra.es/soporte.html</loc>
+    <lastmod>2026-08-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
