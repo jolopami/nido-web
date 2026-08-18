@@ -401,6 +401,8 @@ img { display: block; max-width: 100%; }
 }
 .faq summary { cursor: pointer; color: var(--forest-900); font-weight: 850; }
 .faq details p { margin: 12px 0 0; color: var(--muted); }
+.faq-support { margin: 24px 0 0; color: var(--muted); text-align: center; }
+.faq-support a { color: var(--forest-800); font-weight: 800; }
 
 .waitlist { padding-top: 45px; padding-bottom: 100px; }
 .waitlist-card {
